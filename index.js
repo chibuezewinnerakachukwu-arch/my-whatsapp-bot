@@ -20,7 +20,8 @@ app.post("/webhook", (req, res) => {
   } else if (message === "2") {
     reply = "Thanks for your interest in our services!";
   } else if (message === "3") {
-    reply = "Please contact the owner directly.";
+    reply =Sorry but my administrator (winner) is not available at the moment.
+You can either give him a call or you contact him later ok.";
   } else {
     reply = "Sorry, I don't understand. Type MENU to see my options.";
   }
